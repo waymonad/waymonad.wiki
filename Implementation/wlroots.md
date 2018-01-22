@@ -20,7 +20,7 @@ This provides us with:
 A **lot** of things are in `wlroots` and it's quite nice to have it.
 It's implemented in C (which I know some will dislike), but the code disciplin and general quality is good.
 
-Another point about things in `wlroots`: It will be shared between us, [sway](https://github.com/swaywm/sway) and [way-cooler](https://github.com/way-cooler/way-cooler) which should make it easier to share some utilities and build things compatible with each other.
+Another point about things in `wlroots`: It will be shared between us, [sway](https://github.com/swaywm/sway), [way-cooler](https://github.com/way-cooler/way-cooler) and hopefully more in future, which should make it easier to share some utilities and build things compatible with each other.
 
 
 ### Alternatives
