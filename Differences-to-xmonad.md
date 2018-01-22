@@ -5,6 +5,8 @@ I've you have come from xmonad this page is for you.
 * We can show windows multiple times (Proxy/Multi-view)
 * We can remap input
 * We can do silly things (force scale, overlay?, warp?) with windows
+* The ViewSet core structure can be exchanged for another (after I was asked for this :)
+* Hooking a few things should be more reliable (output config etc.)
 
 # Differences
 * We have to provide IPC interfaces the X server provided so far
